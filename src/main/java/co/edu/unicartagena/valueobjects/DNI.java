@@ -1,4 +1,4 @@
 package co.edu.unicartagena.valueobjects;
 
-public record DNI(String dni) {
+public record DNI(long dni) {
 }
