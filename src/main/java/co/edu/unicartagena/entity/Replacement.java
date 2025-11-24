@@ -1,9 +1,11 @@
 package co.edu.unicartagena.entity;
 
+import lombok.Data;
 import lombok.RequiredArgsConstructor;
 
 import java.util.UUID;
 
+@Data
 @RequiredArgsConstructor
 public class Replacement {
     private final UUID id;
